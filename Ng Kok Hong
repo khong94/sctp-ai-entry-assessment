@@ -1,0 +1,137 @@
+# Question 1 - Functions and Conditionals
+# Topic: Temperature Converter
+#
+# Task 1:
+# Write a function called convertTemp that accepts two arguments:
+#   - value: a numeric temperature value
+#   - unit: a string, either "C" for Celsius or "F" for Fahrenheit
+#
+# The function should:
+#   - Convert Celsius to Fahrenheit if unit is "C"  →  Formula: (value × 9/5) + 32
+#   - Convert Fahrenheit to Celsius if unit is "F"  →  Formula: (value − 32) × 5/9
+#   - Return -1 if unit is neither "C" nor "F"
+#   - Round the result to 2 decimal places before returning
+
+def convertTemp(value, unit):
+ # Add your code here
+    define convertTemp(value, unit):
+      if unit == "C":
+        return round((value * 9/5) + 32, 2)
+      else if unit == "F":
+        return round((value - 32) * 5/9, 2)
+      else:
+        return -1
+    pass
+
+# Task 2:
+# Call the function with the following inputs and print each result:
+#   convertTemp(100, "C")     → Expected: 212.0
+#   convertTemp(32, "F")      → Expected: 0.0
+#   convertTemp(37, "C")      → Expected: 98.6
+#   convertTemp("invalid","X")→ Expected: -1
+
+# Add your code here
+    define convertTemp(value, unit):
+      if unit == "C":
+        return round((value * 9/5) + 32, 2)
+      else if unit == "F":
+        return round((value - 32) * 5/9, 2)
+      else:
+        return -1
+
+    print(convertTemp(100, "C"))      
+    print(convertTemp(32, "F"))       
+    print(convertTemp(37, "C"))       
+    print(convertTemp("invalid", "X")) 
+
+# Question 2 - Arrays and Loops
+# Topic: Inventory Tracker
+#
+# Task 1:
+# Declare an empty list called inventory to store item names as strings.
+
+# Add your code here
+  inventory = []
+
+# Task 2:
+# Write a function called addItem(itemName) that adds the given item to the
+# inventory list. If the item already exists, print a message instead of adding it.
+# Example message: "Mouse is already in inventory."
+
+def addItem(itemName):
+    # Add your code here
+      define addItem(itemName):
+        if itemName in inventory:
+          print("{itemName} is already in inventory.")
+    pass
+
+# Task 3:
+# Write a function called listInventory() that prints all items in the inventory.
+# If the inventory is empty, print: "Inventory is empty."
+
+def listInventory():
+    # Add your code here
+      define listInventory():
+        if not inventory:
+          print("Inventory is empty.")
+        else:
+          print(item)
+    pass
+
+# Task 4:
+# Call the functions in this order and observe the output:
+addItem("Laptop")
+addItem("Mouse")
+addItem("Keyboard")
+addItem("Mouse")   # Should trigger duplicate warning
+listInventory()
+
+# Expected output:
+# Mouse is already in inventory.
+# Inventory: ['Laptop', 'Mouse', 'Keyboard']
+
+# Question 3 - String Manipulation
+# Topic: Name Formatting Utility
+#
+# Task 1:
+# Write a function called formatName(firstName, lastName) that accepts two strings
+# and returns a formatted string in this format: "lastName, firstName"
+# Example: formatName("John", "Smith") → "Smith, John"
+
+def formatName(firstName, lastName):
+    # Add your code here
+        define formatName(firstName, lastName):
+          return f"{lastName}, {firstName}"
+    pass
+
+# Task 2:
+# Write a function called formatInitials(firstName, lastName) that returns the
+# initials of the person as a string in uppercase.
+# Example: formatInitials("john", "smith") → "J.S."
+# Note: your function should handle inputs in any case (upper, lower, or mixed)
+# and always produce properly capitalised output.
+
+def formatInitials(firstName, lastName):
+    # Add your code here
+      define formatInitials(firstName, lastName):
+        return f"{firstName[0].upper()}{lastName[0].upper()}"
+    pass
+
+# Task 3:
+# Call both functions with the following inputs and print each result:
+#   formatName("Alice", "Tan")  → Expected: "Tan, Alice"
+#   formatName("bob", "lim")    → Expected: "Lim, Bob"
+#   formatInitials("Alice","Tan") → Expected: "A.T."
+#   formatInitials("bob","lim")   → Expected: "B.L."
+
+# Add your code here
+    define formatName(firstName, lastName):
+      return f"{lastName.capitalize()}, {firstName.capitalize()}"
+
+    define formatInitials(firstName, lastName):
+      return f"{firstName[0].upper()}.{lastName[0].upper()}."
+
+    print(formatName("Alice", "Tan"))      
+    print(formatName("bob", "lim"))        
+    print(formatInitials("Alice", "Tan"))      
+    print(formatInitials("bob", "lim"))     
